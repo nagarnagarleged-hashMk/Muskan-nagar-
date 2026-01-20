@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowPath | Beauty & Skincare Blog</title>
+  <meta name="description" content="GlowPath is a professional beauty and skincare affiliate blog by Mushkan Kumari Nagar. Honest reviews, glowing skin tips, and hair care guides." />
+  <style>
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Create Account</h2>
+
+<form onsubmit="signup(event)">
+  <input type="email" id="signupEmail" placeholder="Email" required>
+  <input type="password" id="signupPassword" placeholder="Password" required>
+  <button type="submit">Sign Up</button>
+</form>
+
+<p>Already have an account?
+  <a href="index.html">Login</a>
+</p>
+
+<script src="auth.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form onsubmit="login(event)">
+  <input type="email" id="loginEmail" placeholder="Email" required>
+  <input type="password" id="loginPassword" placeholder="Password" required>
+  <button type="submit">Login</button>
+</form>
+
+<p>Don't have an account?
+  <a href="signup.html">Sign Up</a>
+</p>
+
+<script src="auth.js"></script>
+</body>
+</html>
+
+  
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(120deg, #f7c6d9, #fde2e4);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #b03060;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      padding: 60px 40px;
+      align-items: center;
+    }
+    .hero h2 {
+      font-size: 36px;
+      color: #b03060;
+    }
+    .hero p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    section {
+      padding: 60px 40px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .section-title h3 {
+      font-size: 28px;
+      color: #b03060;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card div {
+      padding: 20px;
+    }
+    .card h4 {
+      margin-top: 0;
+      color: #b03060;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #fff;
+      background: #b03060;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .about {
+      background: #fde2e4;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .contact {
+      max-width: 700px;
+      margin: auto;
+    }
+    .contact p {
+      font-size: 16px;
+    }
+    footer {
+      background: #b03060;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GlowPath</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#blog">Blog</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h2>Your Path to Natural Glow</h2>
+    <p>
+      Welcome to <strong>GlowPath.com</strong>, a professional beauty and skincare affiliate blog.
+      Here you’ll find honest product reviews, skincare routines, and hair care tips
+      designed to help you achieve clear skin and healthy hair.
+    </p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Beautiful woman with clear skin and healthy hair" />
+</section>
+
+<section id="categories">
+  <div class="section-title">
+    <h3>Explore by Category</h3>
+    <p>Search and filter beauty & skincare content for Men and Women</p>
+  </div>
+
+  <!-- Search & Filter -->
+  <div style="max-width:900px;margin:0 auto 30px auto;display:flex;gap:15px;flex-wrap:wrap;justify-content:center;">
+    <input type="text" placeholder="Search skincare or hair care..." style="padding:12px 16px;width:260px;border-radius:10px;border:1px solid #ccc;" />
+    <select style="padding:12px 16px;border-radius:10px;border:1px solid #ccc;">
+      <option>All Categories</option>
+      <option>Men – Skin Care</option>
+      <option>Men – Hair Care</option>
+      <option>Women – Skin Care</option>
+      <option>Women – Hair Care</option>
+    </select>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" alt="Men skincare" />
+      <div>
+        <h4>Men’s Grooming & Skincare</h4>
+        <p>Easy routines and product reviews focused on men’s skin and hair health.</p>
+        <a href="#men">Explore Men</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Women skincare" />
+      <div>
+        <h4>Women’s Beauty & Skincare</h4>
+        <p>Glow-focused skincare, hair care, and beauty product recommendations.</p>
+        <a href="#women">Explore Women</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="section-title">
+    <h3>Featured Affiliate Products</h3>
+    <p>Carefully selected skincare & hair care products we trust</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585232351009-aa87416fca90" alt="Face serum" />
+      <div>
+        <h4>Vitamin C Face Serum</h4>
+        <p>Helps brighten skin, reduce dark spots, and improve overall glow.</p>
+        <a href="#" style="background:#2e8b57">Buy on Amazon</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd" alt="Hair oil" />
+      <div>
+        <h4>Herbal Hair Growth Oil</h4>
+        <p>Strengthens roots, reduces hair fall, and supports healthy growth.</p>
+        <a href="#" style="background:#2e8b57">Buy on Amazon</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6" alt="Face wash" />
+      <div>
+        <h4>Gentle Face Wash (Men & Women)</h4>
+        <p>Cleans pores deeply without drying the skin. Suitable for daily use.</p>
+        <a href="#" style="background:#2e8b57">Buy on Amazon</a>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="section-title">
+    <h3>Beauty & Skincare Blogs</h3>
+    <p>Unique, research-based content for glowing skin and healthy hair (Men & Women)</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Woman clear skin" />
+      <div>
+        <h4>7 Habits of Women With Naturally Clear Skin</h4>
+        <p>A unique guide explaining lifestyle, skincare steps, and product choices that help women maintain clear, radiant skin naturally.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" alt="Man healthy skin" />
+      <div>
+        <h4>Men’s Skincare Guide: Simple Routine for Healthy Skin</h4>
+        <p>This blog breaks myths around men’s skincare and shares a simple daily routine for clear, fresh-looking skin.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="Woman healthy hair" />
+      <div>
+        <h4>Hair Care Secrets for Strong, Shiny Hair (Women)</h4>
+        <p>From oiling techniques to shampoo selection, learn how women can improve hair strength and natural shine.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975922324-0c3c0a41d3f4" alt="Man healthy hair" />
+      <div>
+        <h4>How Men Can Stop Hair Fall & Improve Hair Growth</h4>
+        <p>A practical, science-backed blog focused on men’s hair fall control, scalp care, and growth-friendly habits.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <h3>About GlowPath</h3>
+    <p>
+      GlowPath is owned and managed by <strong>Mushkan Kumari Nagar</strong>.
+      This platform is created to share genuine beauty knowledge, skincare education,
+      and trusted affiliate recommendations. Our mission is to guide people toward
+      confidence through healthy skin and hair.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h3>Contact Us</h3>
+    <p><strong>Website:</strong> GlowPath.com</p>
+    <p><strong>Owner:</strong> Mushkan Kumari Nagar</p>
+    <p><strong>Email:</strong> nagarnagar@gmail.com</p>
+    <p>
+      For collaborations, affiliate partnerships, or queries related to beauty and skincare,
+      feel free to contact us via email.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 GlowPath.com | All Rights Reserved</p>
+</footer>
+
+<!-- MEN PRODUCTS PAGE -->
+<section id="men" style="padding:60px 40px;background:#f9f9f9;">
+  <div class="section-title">
+    <h3>Men Only – Grooming & Skincare Products</h3>
+    <p>Best-rated skincare & hair care products specially selected for men</p>
+  </div>
+  <div class="cards product" data-category="men">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273" alt="Men face wash" />
+      <div>
+        <h4>Men’s Oil Control Face Wash</h4>
+        <p>Reduces oil, removes dirt, and keeps skin fresh all day.</p>
+        <a href="#">Buy Now</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd" alt="Men hair oil" />
+      <div>
+        <h4>Anti Hair-Fall Hair Oil (Men)</h4>
+        <p>Strengthens roots and supports healthy hair growth.</p>
+        <a href="#">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WOMEN PRODUCTS PAGE -->
+<section id="women" style="padding:60px 40px;">
+  <div class="section-title">
+    <h3>Women Only – Beauty & Skincare Products</h3>
+    <p>Glow-enhancing skincare & hair care products for women</p>
+  </div>
+  <div class="cards product" data-category="women">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585232351009-aa87416fca90" alt="Women serum" />
+      <div>
+        <h4>Vitamin C Glow Serum</h4>
+        <p>Brightens skin, reduces dark spots, and boosts glow.</p>
+        <a href="#">Buy Now</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="Women hair mask" />
+      <div>
+        <h4>Nourishing Hair Mask</h4>
+        <p>Deep conditioning for smooth and shiny hair.</p>
+        <a href="#">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP 10 COMPARISON TABLE -->
+<section style="padding:60px 40px;background:#fde2e4;">
+  <div class="section-title">
+    <h3>Top 10 Skincare & Hair Care Products Comparison</h3>
+  </div>
+  <div style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;">
+      <tr style="background:#b03060;color:#fff;">
+        <th style="padding:12px;">Rank</th>
+        <th>Product</th>
+        <th>Best For</th>
+        <th>Rating</th>
+        <th>Buy</th>
+      </tr>
+      <tr><td style="padding:10px;">1</td><td>Vitamin C Serum</td><td>Glow Skin</td><td>⭐4.6</td><td><a href="#">Amazon</a></td></tr>
+      <tr><td style="padding:10px;">2</td><td>Gentle Face Wash</td><td>Daily Clean</td><td>⭐4.5</td><td><a href="#">Amazon</a></td></tr>
+      <tr><td style="padding:10px;">3</td><td>Hair Growth Oil</td><td>Hair Fall</td><td>⭐4.4</td><td><a href="#">Amazon</a></td></tr>
+      <tr><td style="padding:10px;">4</td><td>Sunscreen SPF 50</td><td>Protection</td><td>⭐4.5</td><td><a href="#">Amazon</a></td></tr>
+      <tr><td style="padding:10px;">5</td><td>Night Cream</td><td>Repair</td><td>⭐4.3</td><td><a href="#">Amazon</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- DYNAMIC FILTER SCRIPT -->
+<script>
+  const searchInput = document.querySelector('input[placeholder^="Search"]');
+  const selectFilter = document.querySelector('select');
+
+  function filterProducts() {
+    const searchValue = searchInput.value.toLowerCase();
+    const filterValue = selectFilter.value.toLowerCase();
+    document.querySelectorAll('.card').forEach(card => {
+      const text = card.innerText.toLowerCase();
+      const matchSearch = text.includes(searchValue);
+      const matchFilter = filterValue === 'all categories' || text.includes(filterValue.split(' ')[0]);
+      card.style.display = matchSearch && matchFilter ? 'block' : 'none';
+    });
+  }
+
+  searchInput.addEventListener('input', filterProducts);
+  selectFilter.addEventListener('change', filterProducts);
+</script>
+
+</body>
+</html>
+ <hea
+ d><meta name="robots" content="index, followfo
+ 
+ <head><meta name="robots" content="index, follow">
+<link rel="canonical" href="https://glowpath.netlify.app/">
+</head>
+<head><head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>GlowPath | Beauty & Skincare Blog</title>
+
+  <meta name="description" content="GlowPath is a professional beauty and skincare affiliate blog by Mushkan Kumari Nagar. Honest reviews, glowing skin tips, and hair care guides." />
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://glowpath.netlify.app/">
+</head>
+</head>
+
+<section style="padding:60px 40px;background:#f9f9f9;">
+  <div class="section-title">
+    <h3>AI Skin Type Quiz</h3>
+    <p>Find your skin type in 30 seconds & get product recommendations</p>
+  </div>
+
+  <div style="max-width:600px;margin:auto;background:#fff;padding:30px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.1);">
+    
+    <p><strong>1. Your skin feels oily after few hours?</strong></p>
+    <button onclick="selectAnswer('oily')">Yes</button>
+    <button onclick="selectAnswer('dry')">No</button>
+
+    <p style="margin-top:20px;"><strong>2. Do you get pimples often?</strong></p>
+    <button onclick="selectAnswer('acne')">Yes</button>
+    <button onclick="selectAnswer('normal')">No</button>
+
+    <p style="margin-top:20px;"><strong>3. Skin feels tight after washing?</strong></p>
+    <button onclick="selectAnswer('dry')">Yes</button>
+    <button onclick="selectAnswer('normal')">No</button>
+
+    <div id="result" style="margin-top:30px;font-size:18px;font-weight:bold;color:#b03060;"></div>
+  </div>
+</section>
+<script>
+let score = {
+  oily: 0,
+  dry: 0,
+  acne: 0,
+  normal: 0
+};
+
+function selectAnswer(type) {
+  score[type]++;
+  showResult();
+}
+
+function showResult() {
+  let skinType = 'Normal Skin';
+
+  if (score.oily > score.dry && score.oily > score.normal) {
+    skinType = 'Oily Skin – Use oil control face wash & gel moisturizer';
+  }
+  if (score.dry > score.oily) {
+    skinType = 'Dry Skin – Use hydrating cleanser & moisturizer';
+  }
+  if (score.acne > 1) {
+    skinType = 'Acne Prone Skin – Use salicylic acid products';
+  }
+
+  document.getElementById('result').innerHTML =
+    'Your Skin Type: ' + skinType +
+    '<br><br><a href="#blog" style="color:green;">See Recommended Products</a>';
+}
+</script>
+</body>
+
+<section style="padding:60px 40px;background:#fde2e4;">
+  <div class="section-title">
+    <h3>Smart AI Skin Analysis Quiz</h3>
+    <p>Answer honestly & get your personalized skincare routine</p>
+  </div>
+
+  <div style="max-width:700px;margin:auto;background:#fff;padding:30px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+
+    <div class="quiz-question">
+      <p><strong>1. How does your skin feel after washing?</strong></p>
+      <button onclick="answer('dry')">Tight & Dry</button>
+      <button onclick="answer('oily')">Oily & Shiny</button>
+      <button onclick="answer('normal')">Comfortable</button>
+    </div>
+
+    <div class="quiz-question">
+      <p><strong>2. Main skin concern?</strong></p>
+      <button onclick="answer('acne')">Acne / Pimples</button>
+      <button onclick="answer('pigmentation')">Dark spots</button>
+      <button onclick="answer('aging')">Fine lines</button>
+    </div>
+
+    <div class="quiz-question">
+      <p><strong>3. Sun exposure per day?</strong></p>
+      <button onclick="answer('sun')">More than 2 hours</button>
+      <button onclick="answer('lowSun')">Less than 1 hour</button>
+    </div>
+
+    <div class="quiz-question">
+      <p><strong>4. Your age group?</strong></p>
+      <button onclick="answer('teen')">Below 20</button>
+      <button onclick="answer('adult')">20–35</button>
+      <button onclick="answer('mature')">35+</button>
+    </div>
+
+    <div id="aiResult" style="margin-top:30px;font-size:18px;font-weight:bold;color:#b03060;"></div>
+  </div>
+</section>
+
+<script>
+let data = {
+  dry: 0,
+  oily: 0,
+  normal: 0,
+  acne: 0,
+  pigmentation: 0,
+  aging: 0,
+  sun: 0,
+  teen: 0,
+  adult: 0,
+  mature: 0
+};
+
+function answer(type) {
+  data[type]++;
+  generateResult();
+}
+
+function generateResult() {
+  let skinType = "Normal Skin";
+  let routine = "";
+
+  if (data.oily > data.dry) skinType = "Oily Skin";
+  if (data.dry > data.oily) skinType = "Dry Skin";
+
+  if (data.acne > 0) routine = "Use salicylic acid cleanser + gel moisturizer";
+  if (data.pigmentation > 0) routine = "Use Vitamin C serum + sunscreen";
+  if (data.aging > 0) routine = "Use retinol night cream + sunscreen";
+
+  document.getElementById("aiResult").innerHTML = `
+    🔍 <strong>Skin Type:</strong> ${skinType}<br><br>
+    💡 <strong>Recommended Routine:</strong> ${routine}<br><br>
+    🛒 <a href="#blog" style="color:green;">See Recommended Products</a>
+  `;
+}
+</script>
+</body>
+<script>
+const products = {
+  oily: [
+    {
+      name: "Oil Control Face Wash",
+      link: "https://www.amazon.in/?tag=yourid-21"
+    }
+  ],
+  dry: [
+    {
+      name: "Hydrating Moisturizer",
+      link: "https://www.amazon.in/?tag=yourid-21"
+    }
+  ],
+  acne: [
+    {
+      name: "Salicylic Acid Cleanser",
+      link: "https://www.amazon.in/?tag=yourid-21"
+    }
+  ]
+};
+</script>
+User → Chat Box
+↓
+Website (JavaScript)
+↓
+ChatGPT API
+↓
+AI Response
+↓
+Affiliate Product Suggestion
+<section style="padding:60px 40px;">
+  <h3>Ask Our AI Skincare Assistant</h3>
+  <input type="text" placeholder="Ask your skin problem..."
+    style="width:100%;padding:12px;">
+  <p style="margin-top:10px;color:#777;">
+    AI assistant coming soon 🚀
+  </p>
+</section>
+<div style="margin-top:30px;padding:20px;border:1px dashed #b03060;border-radius:12px;">
+  <h4>🎁 Get FREE Skincare PDF</h4>
+  <p>Enter your email to receive your personalized skincare guide</p>
+
+  <form>
+    <input type="email" placeholder="Enter your email"
+      style="width:100%;padding:12px;margin-bottom:10px;" required>
+
+    <button type="submit"
+      style="background:#b03060;color:#fff;padding:12px;width:100%;border:none;border-radius:8px;">
+      Send My Free PDF
+    </button>
+  </form>
+
+  <p style="font-size:12px;color:#777;margin-top:8px;">
+    We respect your privacy. No spam.
+  </p>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowPath Beauty | AI Virtual Assistant</title>
+<meta name="description" content="GlowPath Beauty - AI Virtual Assistant for skincare & beauty affiliate marketing">
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #333;
+}
+header {
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    padding: 30px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+button {
+    background: #ff758c;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+button:hover {
+    background: #ff5a7a;
+}
+#chatbox {
+    height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 10px;
+    background: #fafafa;
+}
+input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>GlowPath Beauty</h1>
+    <p>AI Virtual Assistant for Beauty & Skincare</p>
+    <nav>
+        <a href="#assistant">AI Assistant</a>
+        <a href="#blog">Blog</a>
+        <a href="#affiliate">Top Products</a>
+    </nav>
+</header>
+
+<section id="assistant">
+    <div class="card">
+        <h2>💬 AI Virtual Assistant</h2>
+        <div id="chatbox"></div><br>
+        <input type="text" id="userInput" placeholder="Ask about skincare, beauty tips...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</section>
+
+<section id="blog">
+    <div class="card">
+        <h2>📝 Latest Beauty Blogs</h2>
+        <p><strong>Best Skincare Routine for Glowing Skin</strong></p>
+        <p>Discover dermatologist-recommended skincare routines for natural glow.</p>
+        <button>Read More</button>
+    </div>
+</section>
+
+<section id="affiliate">
+    <div class="card">
+        <h2>🛍️ Recommended Beauty Products</h2>
+        <p>✔ Organic Face Serum</p>
+        <p>✔ Vitamin-C Cream</p>
+        <p>✔ Herbal Face Wash</p>
+        <button>Buy on Amazon</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GlowPath Beauty | AI Affiliate Assistant</p>
+</footer>
+
+<script>
+function sendMessage() {
+    let input = document.getElementById("userInput");
+    let chatbox = document.getElementById("chatbox");
+
+    if(input.value.trim() === "") return;
+
+    chatbox.innerHTML += "<p><strong>You:</strong> " + input.value + "</p>";
+
+    let reply = "I'm GlowPath AI 🤖. I help you choose the best skincare products and routines for glowing skin.";
+
+    setTimeout(() => {
+        chatbox.innerHTML += "<p><strong>GlowPath AI:</strong> " + reply + "</p>";
+        chatbox.scrollTop = chatbox.scrollHeight;
+    }, 800);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
+<section id="affiliate">
+    <div class="card">
+        <h2>🛍️ Recommended Beauty Products</h2>
+
+        <p><strong>🌿 Organic Face Serum</strong></p>
+        <a href="https://www.amazon.in/dp/YOUR_AMAZON_LINK" target="_blank">
+            <button>Buy on Amazon</button>
+        </a>
+        <a href="https://www.meesho.com/YOUR_MEESHO_LINK" target="_blank">
+            <button>Buy on Meesho</button>
+        </a>
+
+        <hr>
+
+        <p><strong>✨ Vitamin C Cream</strong></p>
+        <a href="https://www.flipkart.com/YOUR_FLIPKART_LINK" target="_blank">
+            <button>Buy on Flipkart</button>
+        </a>
+        <a href="https://www.myntra.com/YOUR_MYNTRA_LINK" target="_blank">
+            <button>Buy on Myntra</button>
+        </a>
+
+        <hr>
+
+        <p><strong>🌸 Herbal Face Wash</strong></p>
+        <a href="https://www.amazon.in/dp/YOUR_AMAZON_LINK" target="_blank">
+            <button>Amazon Deal</button>
+        </a>
+        <a href="https://www.meesho.com/YOUR_MEESHO_LINK" target="_blank">
+            <button>Meesho Offer</button>
+        </a>
+    </div>
+</section>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GlowPath Beauty | AI Sales Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#fff4f8;
+    margin:0;
+    padding:0;
+}
+header{
+    background:linear-gradient(to right,#ff6fa5,#ff8fb1);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.card{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+#chatbox{
+    height:260px;
+    overflow-y:auto;
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:10px;
+    background:#fafafa;
+}
+input{
+    width:75%;
+    padding:10px;
+    border-radius:20px;
+    border:1px solid #ccc;
+}
+button{
+    background:#ff6fa5;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    margin:5px;
+}
+button:hover{
+    background:#ff4f8b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>GlowPath Beauty</h1>
+<p>AI Sales Assistant for Skincare & Beauty</p>
+</header>
+
+<div class="card">
+<h2>💬 Talk to GlowPath AI</h2>
+<div id="chatbox"></div><br>
+<input type="text" id="userInput" placeholder="Type your answer here...">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+let step = 0;
+let user = {};
+
+const chatbox = document.getElementById("chatbox");
+
+function botReply(text){
+    setTimeout(()=>{
+        chatbox.innerHTML += `<p><strong>GlowPath AI:</strong> ${text}</p>`;
+        chatbox.scrollTop = chatbox.scrollHeight;
+    },600);
+}
+
+function sendMessage(){
+    let input = document.getElementById("userInput");
+    let msg = input.value.trim();
+    if(msg==="") return;
+
+    chatbox.innerHTML += `<p><strong>You:</strong> ${msg}</p>`;
+    input.value = "";
+
+    if(step === 0){
+        user.skin = msg;
+        botReply("Nice 👍 What is your main skin concern? (Acne / Glow / Pigmentation / Anti-aging)");
+        step++;
+    }
+    else if(step === 1){
+        user.problem = msg;
+        botReply("Got it 😊 What is your budget? (Under ₹300 / ₹500 / ₹1000)");
+        step++;
+    }
+    else if(step === 2){
+        user.budget = msg;
+        showProduct();
+        step++;
+    }
+}
+
+function showProduct(){
+    let productHTML = `
+    <p><strong>GlowPath AI:</strong> Based on your answers, this is best for you 👇</p>
+
+    <p>✨ <strong>Vitamin C Serum</strong><br>
+    Skin Type: ${user.skin}<br>
+    Best for: ${user.problem}<br>
+    Budget: ${user.budget}</p>
+
+    <a href="https://www.amazon.in/dp/YOUR_AMAZON_LINK" target="_blank">
+        <button>Buy on Amazon</button>
+    </a>
+
+    <a href="https://www.meesho.com/YOUR_MEESHO_LINK" target="_blank">
+        <button>Buy on Meesho</button>
+    </a>
+
+    <a href="https://www.flipkart.com/YOUR_FLIPKART_LINK" target="_blank">
+        <button>Buy on Flipkart</button>
+    </a>
+
+    <a href="https://www.myntra.com/YOUR_MYNTRA_LINK" target="_blank">
+        <button>Buy on Myntra</button>
+    </a>
+    `;
+
+    setTimeout(()=>{
+        chatbox.innerHTML += productHTML;
+        chatbox.scrollTop = chatbox.scrollHeight;
+    },800);
+}
+
+/* Start Conversation */
+botReply("Hi 👋 I’m GlowPath AI. What is your skin type? (Oily / Dry / Combination / Sensitive)");
+</script>
+
+</body>
+</html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GlowPath Beauty | AI Skincare Assistant & Affiliate Blog</title>
+
+<meta name="description" content="GlowPath Beauty is an AI-powered skincare & beauty assistant helping users choose the best products with Amazon, Meesho, Flipkart & Myntra affiliate links.">
+
+<meta name="keywords" content="beauty blog, skincare routine, AI beauty assistant, affiliate marketing beauty, glowpath beauty, vitamin c serum india, best skincare products">
+
+<meta name="author" content="GlowPath Beauty">
+
+<!-- Open Graph (Facebook / Instagram SEO) -->
+<meta property="og:title" content="GlowPath Beauty | AI Skincare Assistant">
+<meta property="og:description" content="AI-powered beauty assistant for skincare tips and best affiliate products.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yourwebsite.com/cover.jpg">
+<meta property="og:url" content="https://yourwebsite.com">
+
+<!-- Twitter SEO -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GlowPath Beauty">
+<meta name="twitter:description" content="AI skincare assistant & beauty affiliate blog">
+
+<link rel="canonical" href="https://yourwebsite.com">
+
+<style>
+/* your existing CSS here */
+</style>
+</head>
+<h1>GlowPath Beauty – AI Skincare & Beauty Assistant</h1>
+
+<h2>AI Sales Assistant for Skincare</h2>
+
+<h2>Best Skincare Products Recommended by AI</h2>
+
+<h3>Vitamin C Serum for Glowing Skin</h3>
+<h3>Herbal Face Wash for Sensitive Skin</h3>
+<section class="card">
+<h2>📝 Best Skincare Tips for Glowing Skin</h2>
+
+<article>
+<h3>Best Skincare Routine for Oily Skin</h3>
+<p>
+If you have oily skin, choosing the right skincare products is very important.
+GlowPath Beauty AI recommends lightweight, non-comedogenic products that help
+control oil and prevent acne.
+</p>
+
+<a href="https://www.amazon.in/dp/YOUR_AMAZON_LINK" target="_blank">
+<button>Check Best Product on Amazon</button>
+</a>
+</article>
+
+<article>
+<h3>Top Vitamin C Serums in India (2026)</h3>
+<p>
+Vitamin C helps in skin brightening, reducing pigmentation and improving
+overall skin texture. Our AI assistant selects the best serum based on
+skin type and budget.
+</p>
+</article>
+</section>
+<h1>GlowPath Beauty – AI Skincare & Beauty Assistant</h1>
+
+<h2>AI Sales Assistant for Skincare</h2>
+
+<h2>Best Skincare Products Recommended by AI</h2>
+
+<h3>Vitamin C Serum for Glowing Skin</h3>
+<h3>Herbal Face Wash for Sensitive Skin</h3>
+<section class="card">
+<h2>📝 Best Skincare Tips for Glowing Skin</h2>
+
+<article>
+<h3>Best Skincare Routine for Oily Skin</h3>
+<p>
+If you have oily skin, choosing the right skincare products is very important.
+GlowPath Beauty AI recommends lightweight, non-comedogenic products that help
+control oil and prevent acne.
+</p>
+
+<section class="card">
+<h2>📝 Best Skincare Tips for Glowing Skin</h2>
+
+<article>
+<h3>Best Skincare Routine for Oily Skin</h3>
+<p>
+If you have oily skin, choosing the right skincare products is very important.
+GlowPath Beauty AI recommends lightweight, non-comedogenic products that help
+control oil and prevent acne.
+</p>
+
+<a href="https://www.amazon.in/dp/YOUR_AMAZON_LINK" target="_blank">
+<button>Check Best Product on Amazon</button>
+</a>
+</artical>
+
+</article>
+</section>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "WebSite",
+"name": "GlowPath Beauty",
+"url": "https://yourwebsite.com",
+"description": "AI-powered beauty & skincare affiliate blog",
+"potentialAction": {
+  "@type": "SearchAction",
+  "target": "https://yourwebsite.com/?q={search_term_string}",
+  "query-input": "required name=search_term_string"
+}
+}
+</script>
+<img src="serum.jpg" alt="Best Vitamin C Serum for Glowing Skin in India">
+Instagram Reel
+      ↓
+Profile Bio Link
+      ↓
+GlowPath Beauty Website (AI Assistant)
+      ↓
+Affiliate Buy Button
+      ↓
+💰 commision
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+    .contact-box {
+      width: 90%;
+      max-width: 450px;
+      background: #fff;
+      margin: 50px auto;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      margin-top: 15px;
+      padding: 12px;
+      background: #ff5a5f;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e14c50;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-box">
+    <h2>Contact Us</h2>
+    <form action="thankyou.html">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+  <style>
+    <!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Create Account</h2>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Create 
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Signup</title>
+</head>
+<body style="font-family:Arial; text-align:center; margin-top:50px;">
+
+<h2 id="title">Signup</h2>
+
+<input id="email" type="email" placeholder="Email"><br><br>
+<input id="password" type="password" placeholder="Password"><br><br>
+
+<button onclick="signup()">Signup</button>
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<script>
+function signup() {
+  var email = document.getElementById("email").value;
+  var pass = document.getElementById("password").value;
+
+  if(email === "" || pass === "") {
+    document.getElementById("msg").innerText = "Fill all fields";
+    return;
+  }
+
+  localStorage.setItem("email", email);
+  localStorage.setItem("password", pass);
+
+  document.getElementById("msg").innerText = "Signup successful ✅ Now login";
+}
+
+function login() {
+  var email = document.getElementById("email").value;
+  var pass = document.getElementById("password").value;
+
+  var savedEmail = localStorage.getItem("email");
+  var savedPass = localStorage.getItem("password");
+
+  if(email === savedEmail && pass === savedPass) {
+    document.getElementById("msg").innerText = "Login successful 🎉";
+  } else {
+    document.getElementById("msg").innerText = "Wrong email or password ❌";
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+
+  
+
